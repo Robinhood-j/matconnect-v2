@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatConnect - Professional Matatu Recruitment Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <i class="fas fa-bus"></i>
+                <span>MatConnect</span>
+            </div>
+            <div class="loading-spinner"></div>
+            <p>Loading amazing experiences...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="logo">
+                <i class="fas fa-bus"></i>
+                MatConnect
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#platform">Platform</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="btn btn-primary">Get Started</a></li>
+                <li class="language-dropdown">
+                    <div class="language-selector">
+                        <i class="fas fa-globe"></i>
+                        <span>EN</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="language-options">
+                        <a href="#" data-lang="en">English</a>
+                        <a href="#" data-lang="sw">Swahili</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content animate-fade-in-up">
+            <h1>Connect, <span class="gradient-text typing-container"><span class="typing-text">Progress</span></span>, Succeed</h1>
+            <p>MatConnect is a digital platform revolutionizing Kenya's matatu industry by connecting drivers, conductors, and Saccos for safer, more efficient transportation.</p>
+            <div class="cta-buttons">
+                <a href="#platform" class="btn btn-primary pulse">
+                    <i class="fas fa-rocket"></i> Start Your Journey
+                </a>
+                <a href="#features" class="btn btn-secondary">
+                    <i class="fas fa-play-circle"></i> Watch Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Kenya Map Section -->
+    <section class="stats-section pattern-bg">
+        <div class="stats-container">
+            <div class="section-header">
+                <h2>Our Nationwide <span class="gradient-text">Coverage</span></h2>
+                <p>MatConnect is transforming transportation across all regions of Kenya</p>
+            </div>
+            
+            <div class="kenya-map">
+                <svg viewBox="0 0 800 900" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Simplified Kenya shape -->
+                    <path class="map-region" d="M300,200 Q400,150 500,200 Q600,250 550,350 Q500,450 400,500 Q300,550 250,450 Q200,350 300,200 Z" />
+                    <!-- Major cities points -->
+                    <circle class="map-point" cx="400" cy="300" r="10" data-city="Nairobi" />
+                    <circle class="map-point" cx="350" cy="400" r="8" data-city="Mombasa" />
+                    <circle class="map-point" cx="500" cy="350" r="8" data-city="Kisumu" />
+                    <circle class="map-point" cx="300" cy="250" r="7" data-city="Nakuru" />
+                </svg>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card modern-card">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Regions Covered</span>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 100%"></div>
+                    </div>
+                </div>
+                <div class="stat-card modern-card">
+                    <span class="stat-number">25K+</span>
+                    <span class="stat-label">Active Users</span>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="stat-card modern-card">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Satisfaction Rate</span>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 98%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-header">
+            <h2>Our Platform <span class="gradient-text">Features</span></h2>
+            <p>Everything you need to run your matatu business efficiently and safely</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card modern-card gradient-border" data-aos="fade-up">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Professional Verification</h3>
+                <p>Comprehensive system to verify that drivers and conductors meet professional standards and government regulations.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> PSV License Verification</li>
+                    <li><i class="fas fa-check"></i> Background Checks</li>
+                    <li><i class="fas fa-check"></i> Training Certificates</li>
+                    <li><i class="fas fa-check"></i> Health Reports</li>
+                </ul>
+            </div>
+
+            <div class="feature-card modern-card gradient-border" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Smart Job Matching</h3>
+                <p>Advanced technology system that connects skilled drivers and conductors with suitable job opportunities.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Automated Matching</li>
+                    <li><i class="fas fa-check"></i> Skill-based Filtering</li>
+                    <li><i class="fas fa-check"></i> Location-based Search</li>
+                    <li><i class="fas fa-check"></i> Real-time Notifications</li>
+                </ul>
+            </div>
+
+            <div class="feature-card modern-card gradient-border" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>Rating & Review System</h3>
+                <p>Complete transparency through a rating system that allows passengers, operators, and peers to provide feedback.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Passenger Feedback</li>
+                    <li><i class="fas fa-check"></i> Operator Ratings</li>
+                    <li><i class="fas fa-check"></i> Peer Reviews</li>
+                    <li><i class="fas fa-check"></i> Performance Analytics</li>
+                </ul>
+            </div>
+
+            <div class="feature-card modern-card gradient-border" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Training & Development</h3>
+                <p>Continuous training platform focusing on safety, customer service, and professional development.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Safety Training</li>
+                    <li><i class="fas fa-check"></i> Customer Service Skills</li>
+                    <li><i class="fas fa-check"></i> Certification Programs</li>
+                    <li><i class="fas fa-check"></i> Progress Tracking</li>
+                </ul>
+            </div>
+
+            <div class="feature-card modern-card gradient-border" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon">
+                    <i class="fas fa-credit-card"></i>
+                </div>
+                <h3>Integrated Payment System</h3>
+                <p>Secure and transparent payments, automatic tip distribution, and financial tracking.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Secure Payments</li>
+                    <li><i class="fas fa-check"></i> Tip Distribution</li>
+                    <li><i class="fas fa-check"></i> Financial Reports</li>
+                    <li><i class="fas fa-check"></i> M-Pesa Integration</li>
+                </ul>
+            </div>
+
+            <div class="feature-card modern-card gradient-border" data-aos="fade-up" data-aos-delay="500">
+                <div class="feature-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Mobile-First Design</h3>
+                <p>Complete mobile application allowing easy access for workers on the go, including offline functionality.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Mobile Apps</li>
+                    <li><i class="fas fa-check"></i> Offline Functionality</li>
+                    <li><i class="fas fa-check"></i> Instant Notifications</li>
+                    <li><i class="fas fa-check"></i> GPS Integration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Carousel Section -->
+    <section class="platform-preview pattern-bg">
+        <div class="preview-container">
+            <div class="section-header">
+                <h2>Success <span class="gradient-text">Stories</span></h2>
+                <p>Hear what our users say about MatConnect</p>
+            </div>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial-track">
+                    <div class="testimonial">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Testimonial" class="testimonial-avatar">
+                        <h3>James Mwangi</h3>
+                        <p style="font-style: italic; color: var(--text-secondary);">"MatConnect helped me find stable employment with a reputable Sacco. The training programs improved my skills and the rating system keeps me motivated to provide excellent service."</p>
+                        <div style="color: var(--accent-color); margin-top: 1rem;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Testimonial" class="testimonial-avatar">
+                        <h3>Grace Atieno</h3>
+                        <p style="font-style: italic; color: var(--text-secondary);">"As a mother, MatConnect gave me the flexibility to work while caring for my children. The customer service training helped me improve my interactions with passengers."</p>
+                        <div style="color: var(--accent-color); margin-top: 1rem;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Testimonial" class="testimonial-avatar">
+                        <h3>Peter Kamau</h3>
+                        <p style="font-style: italic; color: var(--text-secondary);">"After graduating, I struggled to find employment. MatConnect provided training and connected me with a good job. My dream of becoming a transport entrepreneur is now within reach."</p>
+                        <div style="color: var(--accent-color); margin-top: 1rem;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <div class="carousel-dot active"></div>
+                    <div class="carousel-dot"></div>
+                    <div class="carousel-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Preview Section -->
+    <section id="platform" class="platform-preview">
+        <div class="preview-container">
+            <div class="section-header">
+                <h2>Platform Preview</h2>
+                <p>Explore the intuitive interface designed for drivers, conductors, and Sacco operators</p>
+            </div>
+            
+            <div class="preview-tabs">
+                <button class="tab-button active" data-tab="driver">Driver Dashboard</button>
+                <button class="tab-button" data-tab="sacco">Sacco Manager</button>
+                <button class="tab-button" data-tab="conductor">Conductor Profile</button>
+            </div>
+
+            <div id="driver-tab" class="tab-content active">
+                <div class="dashboard-mockup">
+                    <h3 style="color: var(--text-primary); margin-bottom: 2rem;">Driver Dashboard</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                        <div class="modern-card">
+                            <h4 style="color: var(--warning-color); margin-bottom: 1rem;"><i class="fas fa-chart-bar"></i> Revenue Analytics</h4>
+                            <p style="color: var(--text-secondary);">Monthly Revenue: KES 2.4M</p>
+                            <p style="color: var(--text-secondary);">Growth Rate: +12%</p>
+                            <p style="color: var(--text-secondary);">Efficiency Score: 87%</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1rem;"><i class="fas fa-chart-line"></i> Performance Metrics</h4>
+                            <p style="color: var(--text-secondary);">Overall Rating: 4.8/5.0</p>
+                            <p style="color: var(--text-secondary);">Completed Trips: 1,247</p>
+                            <p style="color: var(--text-secondary);">Safety Score: 96%</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--success-color); margin-bottom: 1rem;"><i class="fas fa-briefcase"></i> Job Opportunities</h4>
+                            <p style="color: var(--text-secondary);">Available Jobs: 12</p>
+                            <p style="color: var(--text-secondary);">Pending Applications: 3</p>
+                            <p style="color: var(--text-secondary);">Interview Requests: 2</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--warning-color); margin-bottom: 1rem;"><i class="fas fa-graduation-cap"></i> Training Progress</h4>
+                            <p style="color: var(--text-secondary);">Completed Courses: 8</p>
+                            <p style="color: var(--text-secondary);">Certificates Earned: 3</p>
+                            <p style="color: var(--text-secondary);">Next Training: Safety Update</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sacco-tab" class="tab-content">
+                <div class="dashboard-mockup">
+                    <h3 style="color: var(--text-primary); margin-bottom: 2rem;">Sacco Management Dashboard</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                        <div class="modern-card">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1rem;"><i class="fas fa-users"></i> Workforce Overview</h4>
+                            <p style="color: var(--text-secondary);">Active Drivers: 156</p>
+                            <p style="color: var(--text-secondary);">Active Conductors: 98</p>
+                            <p style="color: var(--text-secondary);">Pending Applications: 23</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--success-color); margin-bottom: 1rem;"><i class="fas fa-shield-alt"></i> Safety Metrics</h4>
+                            <p style="color: var(--text-secondary);">Incident Rate: 0.02%</p>
+                            <p style="color: var(--text-secondary);">Avg Safety Score: 94%</p>
+                            <p style="color: var(--text-secondary);">Training Compliance: 98%</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--warning-color); margin-bottom: 1rem;"><i class="fas fa-coins"></i> Financial Overview</h4>
+                            <p style="color: var(--text-secondary);">Monthly Revenue: KES 12.5M</p>
+                            <p style="color: var(--text-secondary);">Operating Costs: KES 8.2M</p>
+                            <p style="color: var(--text-secondary);">Profit Margin: 34%</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--secondary-color); margin-bottom: 1rem;"><i class="fas fa-road"></i> Route Performance</h4>
+                            <p style="color: var(--text-secondary);">Most Profitable: Route 46</p>
+                            <p style="color: var(--text-secondary);">Highest Volume: Route 17A</p>
+                            <p style="color: var(--text-secondary);">New Routes: 3 Planned</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="conductor-tab" class="tab-content">
+                <div class="dashboard-mockup">
+                    <h3 style="color: var(--text-primary); margin-bottom: 2rem;">Conductor Profile</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                        <div class="modern-card">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1rem;"><i class="fas fa-id-card"></i> Profile Status</h4>
+                            <p style="color: var(--text-secondary);">Verification: Complete</p>
+                            <p style="color: var(--text-secondary);">Rating: 4.6/5.0</p>
+                            <p style="color: var(--text-secondary);">Active Since: Jan 2023</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--success-color); margin-bottom: 1rem;"><i class="fas fa-handshake"></i> Customer Service</h4>
+                            <p style="color: var(--text-secondary);">Positive Reviews: 94%</p>
+                            <p style="color: var(--text-secondary);">Complaint Rate: 0.5%</p>
+                            <p style="color: var(--text-secondary);">Commendations: 45</p>
+                        </div>
+                        <div class="modern-card">
+                            <h4 style="color: var(--warning-color); margin-bottom: 1rem;"><i class="fas fa-coins"></i> Earnings Summary</h4>
+                            <p style="color: var(--text-secondary);">Monthly Average: KES 18,500</p>
+                            <p style="color: var(--text-secondary);">Tips Earned: KES 3,200</p>
+                            <p style="color: var(--text-secondary);">Bonus Eligible: Yes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section pattern-bg">
+        <div class="section-header">
+            <h2>Benefits for Super Metro Sacco</h2>
+            <p>Transform your operations with our comprehensive platform designed specifically for the matatu industry</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card modern-card gradient-border">
+                <div class="benefit-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Enhanced Safety Standards</h3>
+                <p>Reduce incidents by 95% through comprehensive background checks, continuous monitoring, and professional training programs.</p>
+            </div>
+            
+            <div class="benefit-card modern-card gradient-border">
+                <div class="benefit-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Streamlined Recruitment</h3>
+                <p>Cut hiring time by 70% with automated matching, pre-verified candidates, and streamlined application processes.</p>
+            </div>
+            
+            <div class="benefit-card modern-card gradient-border">
+                <div class="benefit-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Improved Profitability</h3>
+                <p>Increase revenue by 25% through better resource allocation, reduced turnover costs, and improved customer satisfaction.</p>
+            </div>
+            
+            <div class="benefit-card modern-card gradient-border">
+                <div class="benefit-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3>Brand Reputation</h3>
+                <p>Build trust with passengers through transparent operations, professional standards, and consistent service quality.</p>
+            </div>
+            
+            <div class="benefit-card modern-card gradient-border">
+                <div class="benefit-icon">
+                    <i class="fas fa-gavel"></i>
+                </div>
+                <h3>Regulatory Compliance</h3>
+                <p>Ensure 100% compliance with NTSA regulations, county requirements, and industry standards through automated tracking.</p>
+            </div>
+            
+            <div class="benefit-card modern-card gradient-border">
+                <div class="benefit-icon">
+                    <i class="fas fa-users-cog"></i>
+                </div>
+                <h3>Workforce Management</h3>
+                <p>Optimize scheduling, track performance, and manage your entire workforce from a single, intuitive dashboard.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Timeline -->
+    <section class="platform-preview">
+        <div class="preview-container">
+            <div class="section-header">
+                <h2>Implementation Roadmap</h2>
+                <p>A strategic 4-phase approach to transform Super Metro Sacco operations</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="modern-card gradient-border">
+                    <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; font-weight: bold;">1</div>
+                        <h3 style="color: var(--text-primary);">Needs Assessment</h3>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">Duration: 2 weeks</p>
+                    <ul style="list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Requirements gathering</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Stakeholder interviews</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Technical specifications</li>
+                        <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Custom feature design</li>
+                    </ul>
+                </div>
+
+                <div class="modern-card gradient-border">
+                    <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--secondary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; font-weight: bold;">2</div>
+                        <h3 style="color: var(--text-primary);">Platform Development</h3>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">Duration: 8 weeks</p>
+                    <ul style="list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Core platform build</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Mobile app development</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Payment integration</li>
+                        <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Security implementation</li>
+                    </ul>
+                </div>
+
+                <div class="modern-card gradient-border">
+                    <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--success-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; font-weight: bold;">3</div>
+                        <h3 style="color: var(--text-primary);">Pilot Testing</h3>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">Duration: 4 weeks</p>
+                    <ul style="list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Limited user testing</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Performance optimization</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Feedback integration</li>
+                        <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Bug fixes & refinements</li>
+                    </ul>
+                </div>
+
+                <div class="modern-card gradient-border">
+                    <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--accent-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1rem; font-weight: bold;">4</div>
+                        <h3 style="color: var(--text-primary);">Full Launch</h3>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">Duration: 2 weeks</p>
+                    <ul style="list-style: none; color: var(--text-secondary);">
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Staff training sessions</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Data migration</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Go-live support</li>
+                        <li><i class="fas fa-check" style="color: var(--success-color); margin-right: 0.5rem;"></i>Continuous monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta-section pattern-bg">
+        <div class="cta-content">
+            <h2>Together We Will Succeed</h2>
+            <p>Join Super Metro Sacco in transforming the matatu sector through professional standards, transparency, and safety measures.</p>
+            
+            <div class="modern-card" style="background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); color: white;">
+                <h3 style="margin-bottom: 1rem; font-size: 1.5rem;">✨ MatConnect Brings You:</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; text-align: left;">
+                    <div><i class="fas fa-shield-alt"></i> Enhanced safety for all</div>
+                    <div><i class="fas fa-chart-line"></i> Increased revenue</div>
+                    <div><i class="fas fa-graduation-cap"></i> Free training programs</div>
+                    <div><i class="fas fa-mobile-alt"></i> Easy-to-use technology</div>
+                    <div><i class="fas fa-hands-helping"></i> Supportive community</div>
+                    <div><i class="fas fa-star"></i> Realizing dreams</div>
+                </div>
+            </div>
+            
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-secondary" onclick="scheduleDemo()">
+                    <i class="fas fa-calendar"></i> Schedule Demo
+                </a>
+                <a href="#" class="btn btn-primary" onclick="requestProposal()">
+                    <i class="fas fa-download"></i> Download Proposal
+                </a>
+            </div>
+            
+            <div class="modern-card" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.2); margin-top: 3rem;">
+                <p style="font-size: 1.1rem; margin: 0; font-weight: 600;">"Every journey begins with the first step - let's start together today!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MatConnect Platform</h3>
+                <p>Connecting and revolutionizing the matatu industry through professional recruitment, transparent operations, and enhanced safety standards.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="#features">Features</a></p>
+                <p><a href="#benefits">Benefits</a></p>
+                <p><a href="#platform">Platform Demo</a></p>
+                <p><a href="#contact">Contact Us</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <p>Driver Verification</p>
+                <p>Conductor Training</p>
+                <p>Sacco Management</p>
+                <p>Safety Monitoring</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-envelope"></i> info@matconnect.co.ke</p>
+                <p><i class="fas fa-phone"></i> +254 717 000 136</p>
+                <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 MatConnect Platform. All rights reserved. | Designed to transform Kenya's transport industry</p>
+        </div>
+    </footer>
+
+    <!-- Floating action button -->
+    <div class="floating-action">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
